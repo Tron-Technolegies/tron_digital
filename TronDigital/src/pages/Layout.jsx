@@ -1,14 +1,15 @@
-import React, { useEffect } from "react";
-import Navbar from "../components/Navbar/Navbar";
-import { Outlet } from "react-router";
-import Footer from "../components/Footer/Footer";
+import { Outlet } from "react-router-dom";
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 
-export default function Layout() {
+function Layout() {
   return (
-    <div>
+    <div className="min-h-screen w-full bg-[#050505] text-white">
       <Navbar />
       <Outlet />
       <Footer />
     </div>
   );
 }
+
+export default Layout;

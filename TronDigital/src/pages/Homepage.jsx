@@ -1,40 +1,41 @@
-import React from "react";
-import Navbar from "../components/Navbar/Navbar";
-import HeroSection from "../components/HeroSection/HeroSection";
-import AboutUs from "../components/AboutUs/AboutUs";
-import HowCanWe from "../components/Howcanwe/HowCanWe";
-import TronVoltSection from "../components/TronVoltSection/TronVoltSection";
-import FutureSection from "../components/FutureSection/FutureSection";
-import OurPrinciplesSection from "../components/PrincipleSection/OurPrincipleSection";
-import OurServices from "../components/OurServices/OurServices";
-import DigitalExperience from "../components/DigitalExperience";
-import DigitalExperts from "../components/DigitalExperts/DigitalExperts";
-import CompanyGrowth from "../components/CompanyGrowth/CompanyGrowth";
-import BrandLogo from "../components/BrandLogo/BrandLogo";
-import InsightsSection from "../components/InsightsSection/InsightsSection";
-import TeamSection from "../components/TeamSection/TeamSection";
-import FAQ from "../components/FAQ/FAQ";
-import Footer from "../components/Footer/Footer";
-import BrainstormNow from "../components/BrainstormNow/BrainstormNow";
-const Homepage = () => {
+import Hero from "../components/home/Hero";
+import Stats from "../components/home/Stats";
+import FeaturedWorks from "../components/home/FeaturedWorks";
+import About from "../components/home/About";
+import Technology from "../components/home/Technology";
+import Services from "../components/home/Services";
+import TronVolt from "../components/home/TronVolt";
+import DigitalCrew from "../components/home/DigitalCrew";
+import Beliefs from "../components/home/Beliefs";
+import Principles from "../components/home/Principles";
+import DigitalExperts from "../components/home/DigitalExperts";
+import ControlFlow from "../components/home/ControlFlow";
+import TechnologyEcosystem from "../components/home/TechnologyEcosystem";
+import Insights from "../components/home/Insights";
+import OurTeam from "../components/home/OurTeam";
+import Brainstorm from "../components/home/Brainstorm";
+
+function Homepage() {
   return (
-    <div>
-      <HeroSection />
-      <AboutUs />
-      <HowCanWe />
-      <TronVoltSection />
-      <FutureSection />
-      <OurPrinciplesSection />
-      <OurServices />
+    <div className="min-h-screen w-full bg-[#050505] px-6 text-white sm:px-10 lg:px-[6%]">
+      <Hero />
+      <Stats />
+      <FeaturedWorks />
+      <About />
+      <Technology />
+      <Services />
+      <TronVolt />
+      <DigitalCrew />
+      <Beliefs />
+      <Principles />
       <DigitalExperts />
-      <CompanyGrowth />
-      <BrandLogo />
-      <InsightsSection />
-      <TeamSection />
-      <FAQ />
-      <BrainstormNow />
+      <ControlFlow />
+      <TechnologyEcosystem />
+      <Insights />
+      <OurTeam />
+      <Brainstorm />
     </div>
   );
-};
+}
 
 export default Homepage;

@@ -1,23 +1,22 @@
-import React, { useEffect } from "react";
-import VoltHero from "../components/TronVoltPage/VoltHero/VoltHero";
-import DigitalMarketingExcellence from "../components/TronVoltPage/DigitalMarketingExcellence/DigitalMarketingExcellence";
-import VoltReadySection from "../components/TronVoltPage/VoltReadySection/VoltReadySection";
-import FeaturesSection from "../components/TronVoltPage/FeaturesSection/FeaturesSection";
-import ContactSection from "../components/TronVoltPage/ContactSection/ContactSection";
-import Footer from "../components/Footer/Footer";
-import NavbarVolt from "../components/TronVoltPage/NavabarVolt/NavbarVolt";
+import VoltHero from "../components/tronvolt/VoltHero";
+import VoltBenefits from "../components/tronvolt/VoltBenefits";
+import DigitalMarketing from "../components/tronvolt/DigitalMarketing";
+import MarketingServices from "../components/tronvolt/MarketingServices";
+import VoltCTA from "../components/tronvolt/VoltCTA";
+import VoltFeatures from "../components/tronvolt/VoltFeatures";
+import ContactCTA from "../components/tronvolt/ContactCTA";
+import Footer from "../components/Footer";
 
 export default function TronVolt() {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  });
   return (
-    <div>
+    <div className="min-h-screen w-full bg-[#050505]">
       <VoltHero />
-      <DigitalMarketingExcellence />
-      <VoltReadySection />
-      <FeaturesSection />
-      <ContactSection />
+      <VoltBenefits />
+      <DigitalMarketing />
+      <MarketingServices />
+      <VoltCTA />
+      <VoltFeatures />
+      <ContactCTA />
     </div>
   );
 }
